@@ -37,17 +37,17 @@ dependencies {
     // Pure runtime
     // Development QoL only; published mods do not require AngelLib.
     runtimeOnlyNonPublishable("industries.angelic.angellib:AngelLib:1.0.4:dev")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Hodgepodge:2.8.21:dev")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:NotEnoughItems:2.9.28-GTNH:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Hodgepodge:2.8.24:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:NotEnoughItems:2.9.32-GTNH:dev")
     runtimeOnlyNonPublishable("curse.maven:archaicfix-677782:6785842")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:GTNHLib:0.12.15:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:GTNHLib:0.12.18:dev")
     runtimeOnlyNonPublishable("dev.dediamondpro.resourcify:VintageResourcify:1.0.5:dev")
     runtimeOnlyNonPublishable("com.falsepattern:forgelin-mc1.7.10:2.4.3-2.4.10")
 
     // Compile + runtime
     devOnlyNonPublishable(rfg.deobf("curse.maven:catalogue-vintage-1465746:8384975")) // 1.0.8-1.7.10
-    devOnlyNonPublishable("com.github.GTNewHorizons:Angelica:2.2.51:dev")
-    devOnlyNonPublishable("com.github.GTNewHorizons:ModularUI2:2.4.6-1.7.10:dev")
+    devOnlyNonPublishable("com.github.GTNewHorizons:Angelica:2.2.54:dev")
+    devOnlyNonPublishable("com.github.GTNewHorizons:ModularUI2:2.4.7-1.7.10:dev")
 
     // Pure compile
     compileOnly("com.github.GTNewHorizons:ModularUI:1.4.1:dev") { transitive = false }
