@@ -8,6 +8,7 @@ import net.minecraft.entity.player.InventoryPlayer;
 import net.minecraft.entity.projectile.EntityArrow;
 import net.minecraft.init.Items;
 import net.minecraft.item.ItemStack;
+import net.minecraft.util.StatCollector;
 import net.minecraft.world.World;
 
 import industries.angelic.vintagepickupnotifier.Config;
@@ -61,7 +62,7 @@ public class AddEntriesHandler {
             return;
         }
 
-        if (addExperienceEntry("Experience", experienceValue, tickCount)) {
+        if (addExperienceEntry(StatCollector.translateToLocal("entity.XPOrb.name"), experienceValue, tickCount)) {
             DrawEntriesHandler.INSTANCE.addHandledEntity(entityId);
         }
     }

@@ -90,7 +90,7 @@ public class DrawEntriesHandler {
             stack = new ItemStack(Items.diamond, 7);
         }
         addEntry(new ItemDisplayEntry(stack, Math.max(1, stack.stackSize)));
-        addEntry(new ExperienceDisplayEntry("Experience", 42, 0));
+        addEntry(new ExperienceDisplayEntry(StatCollector.translateToLocal("entity.XPOrb.name"), 42, 0));
     }
 
     public void clear() {
